@@ -1,0 +1,22 @@
+.k{
+    background-color: black;
+    color: aliceblue;
+    border: 2px solid white;
+    border-radius: 18px;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: large;
+}
+.k1{
+    padding: 10px;
+    background-color: green;
+    color: aliceblue;
+    border: 2px solid white;
+}
+.k4{
+    background-color: rgb(240, 240, 240);
+    color: black;
+}
+.k5{
+    padding: 10px;
+}
